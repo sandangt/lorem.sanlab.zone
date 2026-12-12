@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="960.0" height="460.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">Submission is not execution</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">callers submit tasks; the executor's policy decides when, where and how they run</text>
+  <line x1="48" y1="100" x2="912.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="pool" data-graph-role="container" data-container-id="pool" data-semantic-role="boundary" data-graph-bounds="520,110,920,400">
+  <rect data-graph-role="container" x="520.0" y="110.0" width="400.0" height="290.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="538.0" y="134.0" class="section">EXECUTORSERVICE (EXECUTION POLICY)</text>
+    <rect id="pool-header" data-graph-role="reserved" data-reserved-kind="container-header" x="528" y="116" width="270.5" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="s1" data-graph-role="edge" data-edge-id="s1" data-source="c1" data-target="queue" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 210,175 L 230.4,175 L 230.4,241 L 280,241" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="s2" data-graph-role="edge" data-edge-id="s2" data-source="c2" data-target="queue" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 210,325 L 230.4,325 L 230.4,259 L 280,259" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="t1" data-graph-role="edge" data-edge-id="t1" data-source="queue" data-target="w1" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 460,232 L 480.4,232 L 480.4,180 L 560,180" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="t2" data-graph-role="edge" data-edge-id="t2" data-source="queue" data-target="w2" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 460,250 L 480.4,250 L 480.4,260 L 560,260" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="t3" data-graph-role="edge" data-edge-id="t3" data-source="queue" data-target="w3" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.0" data-bridges="" d="M 460,268 L 480.4,268 L 480.4,340 L 560,340" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="r2" data-graph-role="edge" data-edge-id="r2" data-source="w2" data-target="fut" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 710,260 L 750,260" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <g id="node-c1" data-graph-role="node" data-node-id="c1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="40,140,210,210">
+  <rect x="40.0" y="140.0" width="170.0" height="70.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="125.0" y="158.0" text-anchor="middle" class="node-type">CALLER</text>
+  <text data-text-role="title" data-full-text="HTTP handler" data-text-max-width="146.0" x="125.0" y="181.0" text-anchor="middle" class="node-title" font-size="18">HTTP handler</text>
+  </g>
+  <g id="node-c2" data-graph-role="node" data-node-id="c2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="40,290,210,360">
+  <rect x="40.0" y="290.0" width="170.0" height="70.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="125.0" y="308.0" text-anchor="middle" class="node-type">CALLER</text>
+  <text data-text-role="title" data-full-text="Batch job" data-text-max-width="146.0" x="125.0" y="331.0" text-anchor="middle" class="node-title" font-size="18">Batch job</text>
+  </g>
+  <g id="node-queue" data-graph-role="node" data-node-id="queue" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="280,215,460,285">
+  <rect x="280.0" y="215.0" width="180.0" height="70.0" rx="4.0" fill="#ffffff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="370.0" y="233.0" text-anchor="middle" class="node-type">BOUNDED QUEUE</text>
+  <text data-text-role="title" data-full-text="Pending tasks" data-text-max-width="156.0" x="370.0" y="256.0" text-anchor="middle" class="node-title" font-size="18">Pending tasks</text>
+  </g>
+  <g id="node-w1" data-graph-role="node" data-node-id="w1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="560,150,710,210">
+  <rect x="560.0" y="150.0" width="150.0" height="60.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="635.0" y="168.0" text-anchor="middle" class="node-type">WORKER</text>
+  <text data-text-role="title" data-full-text="Thread 1" data-text-max-width="126.0" x="635.0" y="186.0" text-anchor="middle" class="node-title" font-size="18">Thread 1</text>
+  </g>
+  <g id="node-w2" data-graph-role="node" data-node-id="w2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="560,230,710,290">
+  <rect x="560.0" y="230.0" width="150.0" height="60.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="635.0" y="248.0" text-anchor="middle" class="node-type">WORKER</text>
+  <text data-text-role="title" data-full-text="Thread 2" data-text-max-width="126.0" x="635.0" y="266.0" text-anchor="middle" class="node-title" font-size="18">Thread 2</text>
+  </g>
+  <g id="node-w3" data-graph-role="node" data-node-id="w3" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="560,310,710,370">
+  <rect x="560.0" y="310.0" width="150.0" height="60.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="635.0" y="328.0" text-anchor="middle" class="node-type">WORKER</text>
+  <text data-text-role="title" data-full-text="Thread N" data-text-max-width="126.0" x="635.0" y="346.0" text-anchor="middle" class="node-title" font-size="18">Thread N</text>
+  </g>
+  <g id="node-fut" data-graph-role="node" data-node-id="fut" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="750,225,900,295">
+  <rect x="750.0" y="225.0" width="150.0" height="70.0" rx="4.0" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="825.0" y="243.0" text-anchor="middle" class="node-type">RESULT</text>
+  <text data-text-role="title" data-full-text="Future" data-text-max-width="126.0" x="825.0" y="266.0" text-anchor="middle" class="node-title" font-size="18">Future</text>
+  </g>
+  <g id="s1-label" data-graph-role="label" data-owner="s1" data-graph-bounds="233.4,184,286.04,204">
+  <rect x="233.4" y="184.0" width="52.64" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="259.72" y="198.0" text-anchor="middle" class="arrow-label">submit</text>
+  </g>
+  <g id="t2-label" data-graph-role="label" data-owner="t2" data-graph-bounds="499.28,229,541.12,249">
+  <rect x="499.28" y="229.0" width="41.839999999999996" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="520.2" y="243.0" text-anchor="middle" class="arrow-label">take</text>
+  </g>
+</svg>
