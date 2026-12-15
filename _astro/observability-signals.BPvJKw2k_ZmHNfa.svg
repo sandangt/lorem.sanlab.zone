@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1120.0" height="560.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">What a production-ready service emits</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">each signal goes to a backend built to store and search it</text>
+  <line x1="48" y1="100" x2="1072.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="svc" data-graph-role="container" data-container-id="svc" data-semantic-role="boundary" data-graph-bounds="40,110,400,520">
+  <rect data-graph-role="container" x="40.0" y="110.0" width="360.0" height="410.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="58.0" y="134.0" class="section">ORDER SERVICE</text>
+    <rect id="svc-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="116" width="121.78" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="back" data-graph-role="container" data-container-id="back" data-semantic-role="boundary" data-graph-bounds="700,110,1080,520">
+  <rect data-graph-role="container" x="700.0" y="110.0" width="380.0" height="410.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="718.0" y="134.0" class="section">OBSERVABILITY BACKENDS</text>
+    <rect id="back-header" data-graph-role="reserved" data-reserved-kind="container-header" x="708" y="116" width="186.26" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="k8s" data-target="h" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 740,190 L 360,190" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="prom" data-target="m" data-edge-kind="flow" data-topic-id="" data-flow="read" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 740,280 L 360,280" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="l" data-target="logs" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 360,370 L 740,370" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="t" data-target="trace" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 360,460 L 740,460" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <g id="node-h" data-graph-role="node" data-node-id="h" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,160,360,220">
+  <rect x="80.0" y="160.0" width="280.0" height="60.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="178.0" text-anchor="middle" class="node-type">HEALTH</text>
+  <text data-text-role="title" data-full-text="/actuator/health" data-text-max-width="256.0" x="220.0" y="196.0" text-anchor="middle" class="node-title" font-size="18">/actuator/health</text>
+  </g>
+  <g id="node-m" data-graph-role="node" data-node-id="m" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,250,360,310">
+  <rect x="80.0" y="250.0" width="280.0" height="60.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="268.0" text-anchor="middle" class="node-type">METRICS</text>
+  <text data-text-role="title" data-full-text="Micrometer" data-text-max-width="256.0" x="220.0" y="286.0" text-anchor="middle" class="node-title" font-size="18">Micrometer</text>
+  </g>
+  <g id="node-l" data-graph-role="node" data-node-id="l" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,340,360,400">
+  <rect x="80.0" y="340.0" width="280.0" height="60.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="358.0" text-anchor="middle" class="node-type">LOGS</text>
+  <text data-text-role="title" data-full-text="JSON to stdout" data-text-max-width="256.0" x="220.0" y="376.0" text-anchor="middle" class="node-title" font-size="18">JSON to stdout</text>
+  </g>
+  <g id="node-t" data-graph-role="node" data-node-id="t" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,430,360,490">
+  <rect x="80.0" y="430.0" width="280.0" height="60.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="448.0" text-anchor="middle" class="node-type">TRACES</text>
+  <text data-text-role="title" data-full-text="OpenTelemetry" data-text-max-width="256.0" x="220.0" y="466.0" text-anchor="middle" class="node-title" font-size="18">OpenTelemetry</text>
+  </g>
+  <g id="node-k8s" data-graph-role="node" data-node-id="k8s" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,160,1040,220">
+  <rect x="740.0" y="160.0" width="300.0" height="60.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="890.0" y="178.0" text-anchor="middle" class="node-type">PLATFORM</text>
+  <text data-text-role="title" data-full-text="Kubernetes probes" data-text-max-width="276.0" x="890.0" y="196.0" text-anchor="middle" class="node-title" font-size="18">Kubernetes probes</text>
+  </g>
+  <g id="node-prom" data-graph-role="node" data-node-id="prom" data-semantic-role="cylinder" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,245,1040,315">
+  <ellipse cx="890.0" cy="253.75" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <rect x="740.0" y="253.75" width="300.0" height="52.5" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="306.25" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="271.6" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="890.0" cy="287.0" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text data-text-role="title" data-full-text="Prometheus" data-text-max-width="276.0" x="890.0" y="274.0" text-anchor="middle" class="node-title" font-size="18">Prometheus</text>
+  </g>
+  <g id="node-logs" data-graph-role="node" data-node-id="logs" data-semantic-role="cylinder" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,335,1040,405">
+  <ellipse cx="890.0" cy="343.75" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <rect x="740.0" y="343.75" width="300.0" height="52.5" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="396.25" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="361.6" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="890.0" cy="377.0" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text data-text-role="title" data-full-text="Log store" data-text-max-width="276.0" x="890.0" y="364.0" text-anchor="middle" class="node-title" font-size="18">Log store</text>
+  </g>
+  <g id="node-trace" data-graph-role="node" data-node-id="trace" data-semantic-role="cylinder" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="740,425,1040,495">
+  <ellipse cx="890.0" cy="433.75" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <rect x="740.0" y="433.75" width="300.0" height="52.5" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="486.25" rx="150.0" ry="8.75" fill="#ecfdf5" stroke="#10b981" stroke-width="2.2"/>
+  <ellipse cx="890.0" cy="451.6" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="890.0" cy="467.0" rx="150.0" ry="8.75" fill="none" stroke="#10b981" stroke-opacity="0.25" stroke-width="1.2"/>
+  <text data-text-role="title" data-full-text="Trace store" data-text-max-width="276.0" x="890.0" y="454.0" text-anchor="middle" class="node-title" font-size="18">Trace store</text>
+  </g>
+  <g id="a1-label" data-graph-role="label" data-owner="a1" data-graph-bounds="528.72,159,571.28,179">
+  <rect x="528.72" y="159.0" width="42.56" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="550.0" y="173.0" text-anchor="middle" class="arrow-label">polls</text>
+  </g>
+  <g id="a2-label" data-graph-role="label" data-owner="a2" data-graph-bounds="518.64,249,581.36,269">
+  <rect x="518.64" y="249.0" width="62.72" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="550.0" y="263.0" text-anchor="middle" class="arrow-label">scrapes</text>
+  </g>
+  <g id="a3-label" data-graph-role="label" data-owner="a3" data-graph-bounds="520.2,339,579.8,359">
+  <rect x="520.2" y="339.0" width="59.6" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="550.0" y="353.0" text-anchor="middle" class="arrow-label">shipped</text>
+  </g>
+  <g id="a4-label" data-graph-role="label" data-owner="a4" data-graph-bounds="515.16,429,584.84,449">
+  <rect x="515.16" y="429.0" width="69.67999999999999" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="550.0" y="443.0" text-anchor="middle" class="arrow-label">exported</text>
+  </g>
+</svg>

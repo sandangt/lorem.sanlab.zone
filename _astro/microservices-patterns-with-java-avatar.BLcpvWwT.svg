@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f3b3a"/>
+      <stop offset="0.6" stop-color="#1f6f68"/>
+      <stop offset="1" stop-color="#f2c46d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4d6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff4d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg)"/>
+  <circle cx="240" cy="240" r="190" fill="url(#glow)"/>
+  <g fill="none" stroke="#fff4d6" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.8">
+    <path d="M240 240L150 188"/>
+    <path d="M240 240L330 188"/>
+    <path d="M240 240L150 292"/>
+    <path d="M240 240L330 292"/>
+    <path d="M240 240V136"/>
+    <path d="M240 240V344"/>
+    <path d="M150 188L150 292"/>
+    <path d="M330 188L330 292"/>
+  </g>
+  <g stroke="#0f3b3a" stroke-width="4" stroke-linejoin="round">
+    <path d="M240 196L278 218V262L240 284L202 262V218Z" fill="#f2c46d"/>
+    <path d="M150 152L181 170V206L150 224L119 206V170Z" fill="#e8f1ec"/>
+    <path d="M330 152L361 170V206L330 224L299 206V170Z" fill="#e8f1ec"/>
+    <path d="M150 256L181 274V310L150 328L119 310V274Z" fill="#e8f1ec"/>
+    <path d="M330 256L361 274V310L330 328L299 310V274Z" fill="#e8f1ec"/>
+    <path d="M240 100L271 118V154L240 172L209 154V118Z" fill="#e8f1ec"/>
+    <path d="M240 308L271 326V362L240 380L209 362V326Z" fill="#e8f1ec"/>
+  </g>
+  <g fill="#1f6f68">
+    <rect x="138" y="178" width="24" height="20" rx="3"/>
+    <rect x="318" y="178" width="24" height="20" rx="3"/>
+    <rect x="138" y="282" width="24" height="20" rx="3"/>
+    <rect x="318" y="282" width="24" height="20" rx="3"/>
+    <rect x="228" y="126" width="24" height="20" rx="3"/>
+    <rect x="228" y="334" width="24" height="20" rx="3"/>
+  </g>
+  <g fill="#c8553d">
+    <circle cx="196" cy="214" r="6"/>
+    <circle cx="285" cy="266" r="6"/>
+    <circle cx="240" cy="188" r="5"/>
+    <circle cx="150" cy="240" r="5"/>
+  </g>
+  <path d="M226 232H254M226 244H248" stroke="#0f3b3a" stroke-width="4" stroke-linecap="round"/>
+</svg>

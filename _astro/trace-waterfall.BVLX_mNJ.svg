@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 600" width="1110" height="600" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1110.0" height="600.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">A trace as a waterfall</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">each bar is a span; nesting shows causality, gaps show waiting</text>
+  <line x1="48" y1="100" x2="1062.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="tr" data-graph-role="container" data-container-id="tr" data-semantic-role="boundary" data-graph-bounds="30,110,1080,550">
+  <rect data-graph-role="container" x="30.0" y="110.0" width="1050.0" height="440.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="48.0" y="134.0" class="section">TRACE_ID 4BF92F3577B34DA6</text>
+    <rect id="tr-header" data-graph-role="reserved" data-reserved-kind="container-header" x="38" y="116" width="212.26" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="node-l0" data-graph-role="node" data-node-id="l0" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,150,250,214">
+  <rect x="50.0" y="150.0" width="200.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="frontend" data-text-max-width="176.0" x="150.0" y="182.0" text-anchor="middle" class="node-title" font-size="18">frontend</text>
+  </g>
+  <g id="node-l1" data-graph-role="node" data-node-id="l1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,230,250,294">
+  <rect x="50.0" y="230.0" width="200.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="checkout" data-text-max-width="176.0" x="150.0" y="262.0" text-anchor="middle" class="node-title" font-size="18">checkout</text>
+  </g>
+  <g id="node-l2" data-graph-role="node" data-node-id="l2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,310,250,374">
+  <rect x="50.0" y="310.0" width="200.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="checkout (db)" data-text-max-width="176.0" x="150.0" y="342.0" text-anchor="middle" class="node-title" font-size="18">checkout (db)</text>
+  </g>
+  <g id="node-l3" data-graph-role="node" data-node-id="l3" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,390,250,454">
+  <rect x="50.0" y="390.0" width="200.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="payments" data-text-max-width="176.0" x="150.0" y="422.0" text-anchor="middle" class="node-title" font-size="18">payments</text>
+  </g>
+  <g id="node-l4" data-graph-role="node" data-node-id="l4" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="50,470,250,534">
+  <rect x="50.0" y="470.0" width="200.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text data-text-role="title" data-full-text="payments (bank)" data-text-max-width="176.0" x="150.0" y="502.0" text-anchor="middle" class="node-title" font-size="18">payments (bank)</text>
+  </g>
+  <g id="node-b0" data-graph-role="node" data-node-id="b0" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="280,150,1040,214">
+  <rect x="280.0" y="150.0" width="760.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="660.0" y="168.0" text-anchor="middle" class="node-type">ROOT SPAN</text>
+  <text data-text-role="title" data-full-text="GET /checkout" data-text-max-width="736.0" x="660.0" y="188.0" text-anchor="middle" class="node-title" font-size="18">GET /checkout</text>
+  <text data-text-role="subtitle" data-full-text="0-380 ms" data-text-max-width="736.0" x="660.0" y="210.0" text-anchor="middle" class="node-sub" font-size="12">0-380 ms</text>
+  </g>
+  <g id="node-b1" data-graph-role="node" data-node-id="b1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="320,230,1000,294">
+  <rect x="320.0" y="230.0" width="680.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="660.0" y="248.0" text-anchor="middle" class="node-type">SERVER</text>
+  <text data-text-role="title" data-full-text="POST /orders" data-text-max-width="656.0" x="660.0" y="268.0" text-anchor="middle" class="node-title" font-size="18">POST /orders</text>
+  <text data-text-role="subtitle" data-full-text="20-360 ms" data-text-max-width="656.0" x="660.0" y="290.0" text-anchor="middle" class="node-sub" font-size="12">20-360 ms</text>
+  </g>
+  <g id="node-b2" data-graph-role="node" data-node-id="b2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="340,310,500,374">
+  <rect x="340.0" y="310.0" width="160.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="420.0" y="328.0" text-anchor="middle" class="node-type">CLIENT</text>
+  <text data-text-role="title" data-full-text="INSERT" data-text-max-width="136.0" x="420.0" y="348.0" text-anchor="middle" class="node-title" font-size="18">INSERT</text>
+  <text data-text-role="subtitle" data-full-text="30-110 ms" data-text-max-width="136.0" x="420.0" y="370.0" text-anchor="middle" class="node-sub" font-size="12">30-110 ms</text>
+  </g>
+  <g id="node-b3" data-graph-role="node" data-node-id="b3" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="520,390,960,454">
+  <rect x="520.0" y="390.0" width="440.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="740.0" y="408.0" text-anchor="middle" class="node-type">SERVER</text>
+  <text data-text-role="title" data-full-text="POST /charge" data-text-max-width="416.0" x="740.0" y="428.0" text-anchor="middle" class="node-title" font-size="18">POST /charge</text>
+  <text data-text-role="subtitle" data-full-text="120-340 ms" data-text-max-width="416.0" x="740.0" y="450.0" text-anchor="middle" class="node-sub" font-size="12">120-340 ms</text>
+  </g>
+  <g id="node-b4" data-graph-role="node" data-node-id="b4" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="560,470,940,534">
+  <rect x="560.0" y="470.0" width="380.0" height="64.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="750.0" y="488.0" text-anchor="middle" class="node-type">CLIENT</text>
+  <text data-text-role="title" data-full-text="bank API call" data-text-max-width="356.0" x="750.0" y="508.0" text-anchor="middle" class="node-title" font-size="18">bank API call</text>
+  <text data-text-role="subtitle" data-full-text="140-330 ms" data-text-max-width="356.0" x="750.0" y="530.0" text-anchor="middle" class="node-sub" font-size="12">140-330 ms</text>
+  </g>
+</svg>

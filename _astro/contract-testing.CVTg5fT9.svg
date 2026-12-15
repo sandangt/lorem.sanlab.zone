@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1120.0" height="520.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">One contract tests both sides</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">the provider proves it honours the contract, the consumer tests against a stub built from it</text>
+  <line x1="48" y1="100" x2="1072.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="prov" data-graph-role="container" data-container-id="prov" data-semantic-role="boundary" data-graph-bounds="40,110,360,480">
+  <rect data-graph-role="container" x="40.0" y="110.0" width="320.0" height="370.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="58.0" y="134.0" class="section">PROVIDER: ORDER SERVICE</text>
+    <rect id="prov-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="116" width="187.56" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="cons" data-graph-role="container" data-container-id="cons" data-semantic-role="boundary" data-graph-bounds="760,110,1080,480">
+  <rect data-graph-role="container" x="760.0" y="110.0" width="320.0" height="370.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="778.0" y="134.0" class="section">CONSUMER: API GATEWAY</text>
+    <rect id="cons-header" data-graph-role="reserved" data-reserved-kind="container-header" x="768" y="116" width="182.1" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="contract" data-target="ptest" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 440,215 L 320,215" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="contract" data-target="stub" data-edge-kind="flow" data-topic-id="" data-flow="write" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 680,215 L 800,215" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="ptest" data-target="ctl" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 200,250 L 200,360" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="proxy" data-target="stub" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 920,360 L 920,250" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <g id="node-ptest" data-graph-role="node" data-node-id="ptest" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,180,320,250">
+  <rect x="80.0" y="180.0" width="240.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="200.0" y="198.0" text-anchor="middle" class="node-type">GENERATED TEST</text>
+  <text data-text-role="title" data-full-text="provider check" data-text-max-width="216.0" x="200.0" y="221.0" text-anchor="middle" class="node-title" font-size="18">provider check</text>
+  </g>
+  <g id="node-ctl" data-graph-role="node" data-node-id="ctl" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,360,320,430">
+  <rect x="80.0" y="360.0" width="240.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="200.0" y="378.0" text-anchor="middle" class="node-type">ADAPTER</text>
+  <text data-text-role="title" data-full-text="OrderController" data-text-max-width="216.0" x="200.0" y="401.0" text-anchor="middle" class="node-title" font-size="18">OrderController</text>
+  </g>
+  <g id="node-contract" data-graph-role="node" data-node-id="contract" data-semantic-role="double_rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="440,180,680,250">
+  <rect x="440.0" y="180.0" width="240.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2.0"/>
+  <rect x="446.0" y="186.0" width="228.0" height="58.0" rx="4" fill="none" stroke="#e5e7eb" stroke-width="1.2" opacity="0.65"/>
+  <text x="560.0" y="198.0" text-anchor="middle" class="node-type">CONTRACT</text>
+  <text data-text-role="title" data-full-text="GET /orders/42" data-text-max-width="208.0" x="560.0" y="221.0" text-anchor="middle" class="node-title" font-size="18">GET /orders/42</text>
+  <text data-text-role="subtitle" data-full-text="example request, response" data-text-max-width="208.0" x="560.0" y="243.0" text-anchor="middle" class="node-sub" font-size="12">example request, response</text>
+  </g>
+  <g id="node-stub" data-graph-role="node" data-node-id="stub" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="800,180,1040,250">
+  <rect x="800.0" y="180.0" width="240.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="920.0" y="198.0" text-anchor="middle" class="node-type">HTTP STUB</text>
+  <text data-text-role="title" data-full-text="WireMock" data-text-max-width="216.0" x="920.0" y="221.0" text-anchor="middle" class="node-title" font-size="18">WireMock</text>
+  </g>
+  <g id="node-proxy" data-graph-role="node" data-node-id="proxy" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="800,360,1040,430">
+  <rect x="800.0" y="360.0" width="240.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="920.0" y="378.0" text-anchor="middle" class="node-type">ADAPTER</text>
+  <text data-text-role="title" data-full-text="OrderServiceProxy" data-text-max-width="216.0" x="920.0" y="401.0" text-anchor="middle" class="node-title" font-size="18">OrderServiceProxy</text>
+  </g>
+  <g id="a1-label" data-graph-role="label" data-owner="a1" data-graph-bounds="341.68,184,418.32,204">
+  <rect x="341.68" y="184.0" width="76.64" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="380.0" y="198.0" text-anchor="middle" class="arrow-label">generates</text>
+  </g>
+  <g id="a2-label" data-graph-role="label" data-owner="a2" data-graph-bounds="699.76,184,780.24,204">
+  <rect x="699.76" y="184.0" width="80.48" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="740.0" y="198.0" text-anchor="middle" class="arrow-label">configures</text>
+  </g>
+  <g id="a3-label" data-graph-role="label" data-owner="a3" data-graph-bounds="154.44,291,197,311">
+  <rect x="154.44" y="291.0" width="42.56" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="175.72" y="305.0" text-anchor="middle" class="arrow-label">calls</text>
+  </g>
+  <g id="a4-label" data-graph-role="label" data-owner="a4" data-graph-bounds="874.44,291,917,311">
+  <rect x="874.44" y="291.0" width="42.56" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="895.72" y="305.0" text-anchor="middle" class="arrow-label">calls</text>
+  </g>
+</svg>

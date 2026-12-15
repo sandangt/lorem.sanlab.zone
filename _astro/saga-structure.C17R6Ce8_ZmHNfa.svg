@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1120.0" height="560.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">Order the steps: compensatable, pivot, retriable</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">undo is possible before the pivot, success is guaranteed after it</text>
+  <line x1="48" y1="100" x2="1072.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="comp" data-graph-role="container" data-container-id="comp" data-semantic-role="boundary" data-graph-bounds="40,110,400,520">
+  <rect data-graph-role="container" x="40.0" y="110.0" width="360.0" height="410.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="58.0" y="134.0" class="section">COMPENSATABLE</text>
+    <rect id="comp-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="116" width="131.14" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="piv" data-graph-role="container" data-container-id="piv" data-semantic-role="boundary" data-graph-bounds="440,110,700,520">
+  <rect data-graph-role="container" x="440.0" y="110.0" width="260.0" height="410.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="458.0" y="134.0" class="section">PIVOT</text>
+    <rect id="piv-header" data-graph-role="reserved" data-reserved-kind="container-header" x="448" y="116" width="64.32" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="ret" data-graph-role="container" data-container-id="ret" data-semantic-role="boundary" data-graph-bounds="740,110,1080,520">
+  <rect data-graph-role="container" x="740.0" y="110.0" width="340.0" height="410.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="758.0" y="134.0" class="section">RETRIABLE</text>
+    <rect id="ret-header" data-graph-role="reserved" data-reserved-kind="container-header" x="748" y="116" width="94.48" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="s1" data-target="s2" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 220,240 L 220,290" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="s2" data-target="s3" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 220,360 L 220,410" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="s3" data-target="s4" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 360,445 L 470,445" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="s4" data-target="s5" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 670,445 L 780,445" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a5" data-graph-role="edge" data-edge-id="a5" data-source="s5" data-target="s6" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 910,410 L 910,240" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <g id="node-s1" data-graph-role="node" data-node-id="s1" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,170,360,240">
+  <rect x="80.0" y="170.0" width="280.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="188.0" text-anchor="middle" class="node-type">1 ORDER</text>
+  <text data-text-role="title" data-full-text="createOrder" data-text-max-width="256.0" x="220.0" y="211.0" text-anchor="middle" class="node-title" font-size="18">createOrder</text>
+  <text data-text-role="subtitle" data-full-text="undo: rejectOrder" data-text-max-width="256.0" x="220.0" y="233.0" text-anchor="middle" class="node-sub" font-size="12">undo: rejectOrder</text>
+  </g>
+  <g id="node-s2" data-graph-role="node" data-node-id="s2" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,290,360,360">
+  <rect x="80.0" y="290.0" width="280.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="308.0" text-anchor="middle" class="node-type">2 CUSTOMER</text>
+  <text data-text-role="title" data-full-text="verifyCustomer" data-text-max-width="256.0" x="220.0" y="331.0" text-anchor="middle" class="node-title" font-size="18">verifyCustomer</text>
+  <text data-text-role="subtitle" data-full-text="read only, no undo" data-text-max-width="256.0" x="220.0" y="353.0" text-anchor="middle" class="node-sub" font-size="12">read only, no undo</text>
+  </g>
+  <g id="node-s3" data-graph-role="node" data-node-id="s3" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,410,360,480">
+  <rect x="80.0" y="410.0" width="280.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="220.0" y="428.0" text-anchor="middle" class="node-type">3 KITCHEN</text>
+  <text data-text-role="title" data-full-text="createTicket" data-text-max-width="256.0" x="220.0" y="451.0" text-anchor="middle" class="node-title" font-size="18">createTicket</text>
+  <text data-text-role="subtitle" data-full-text="undo: rejectTicket" data-text-max-width="256.0" x="220.0" y="473.0" text-anchor="middle" class="node-sub" font-size="12">undo: rejectTicket</text>
+  </g>
+  <g id="node-s4" data-graph-role="node" data-node-id="s4" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="470,410,670,480">
+  <rect x="470.0" y="410.0" width="200.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="570.0" y="428.0" text-anchor="middle" class="node-type">4 ACCOUNTING</text>
+  <text data-text-role="title" data-full-text="authorizeCard" data-text-max-width="176.0" x="570.0" y="451.0" text-anchor="middle" class="node-title" font-size="18">authorizeCard</text>
+  <text data-text-role="subtitle" data-full-text="go or no-go" data-text-max-width="176.0" x="570.0" y="473.0" text-anchor="middle" class="node-sub" font-size="12">go or no-go</text>
+  </g>
+  <g id="node-s5" data-graph-role="node" data-node-id="s5" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="780,410,1040,480">
+  <rect x="780.0" y="410.0" width="260.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="910.0" y="428.0" text-anchor="middle" class="node-type">5 KITCHEN</text>
+  <text data-text-role="title" data-full-text="approveTicket" data-text-max-width="236.0" x="910.0" y="451.0" text-anchor="middle" class="node-title" font-size="18">approveTicket</text>
+  </g>
+  <g id="node-s6" data-graph-role="node" data-node-id="s6" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="780,170,1040,240">
+  <rect x="780.0" y="170.0" width="260.0" height="70.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="910.0" y="188.0" text-anchor="middle" class="node-type">6 ORDER</text>
+  <text data-text-role="title" data-full-text="approveOrder" data-text-max-width="236.0" x="910.0" y="211.0" text-anchor="middle" class="node-title" font-size="18">approveOrder</text>
+  </g>
+</svg>

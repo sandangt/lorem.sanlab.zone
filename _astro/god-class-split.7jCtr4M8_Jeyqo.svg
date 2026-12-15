@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1120.0" height="540.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">Splitting a god class</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">one Order class with every field becomes one small model per service</text>
+  <line x1="48" y1="100" x2="1072.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <g id="before" data-graph-role="container" data-container-id="before" data-semantic-role="boundary" data-graph-bounds="40,110,380,490">
+  <rect data-graph-role="container" x="40.0" y="110.0" width="340.0" height="380.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="58.0" y="134.0" class="section">BEFORE: ONE SHARED CLASS</text>
+    <rect id="before-header" data-graph-role="reserved" data-reserved-kind="container-header" x="48" y="116" width="199" height="30" fill="none" stroke="none"/>
+  </g>
+  <g id="after" data-graph-role="container" data-container-id="after" data-semantic-role="boundary" data-graph-bounds="440,110,1080,490">
+  <rect data-graph-role="container" x="440.0" y="110.0" width="640.0" height="380.0" rx="4.0" fill="none" stroke="#e5e7eb" stroke-width="1.4"/>
+  <text x="458.0" y="134.0" class="section">AFTER: EACH SERVICE OWNS ITS OWN MODEL</text>
+    <rect id="after-header" data-graph-role="reserved" data-reserved-kind="container-header" x="448" y="116" width="298.58" height="30" fill="none" stroke="none"/>
+  </g>
+  <path id="r1" data-graph-role="edge" data-edge-id="r1" data-source="p" data-target="o" data-edge-kind="flow" data-topic-id="" data-flow="async" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 562.5,350 L 562.5,220 L 675,220" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <path id="r2" data-graph-role="edge" data-edge-id="r2" data-source="k" data-target="o" data-edge-kind="flow" data-topic-id="" data-flow="async" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 772.5,350 L 772.5,270" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <path id="r3" data-graph-role="edge" data-edge-id="r3" data-source="s" data-target="o" data-edge-kind="flow" data-topic-id="" data-flow="async" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="1" data-route-stretch="1.0" data-bridges="" d="M 975,350 L 975,220 L 870,220" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <g id="node-god" data-graph-role="node" data-node-id="god" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="80,190,340,410">
+  <rect x="80.0" y="190.0" width="260.0" height="220.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="210.0" y="208.0" text-anchor="middle" class="node-type">ORDER (ALL FIELDS)</text>
+  <text data-text-role="title" data-full-text="Order" data-text-max-width="236.0" x="210.0" y="306.0" text-anchor="middle" class="node-title" font-size="18">Order</text>
+  <text data-text-role="subtitle" data-full-text="lines, card, courier, tracking" data-text-max-width="236.0" x="210.0" y="328.0" text-anchor="middle" class="node-sub" font-size="12">lines, card, courier, tracking</text>
+  </g>
+  <g id="node-o" data-graph-role="node" data-node-id="o" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="675,170,870,270">
+  <rect x="675.0" y="170.0" width="195.0" height="100.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="772.5" y="188.0" text-anchor="middle" class="node-type">ORDER SERVICE</text>
+  <text data-text-role="title" data-full-text="Order" data-text-max-width="171.0" x="772.5" y="226.0" text-anchor="middle" class="node-title" font-size="18">Order</text>
+  <text data-text-role="subtitle" data-full-text="lines, total, status" data-text-max-width="171.0" x="772.5" y="248.0" text-anchor="middle" class="node-sub" font-size="12">lines, total, status</text>
+  </g>
+  <g id="node-p" data-graph-role="node" data-node-id="p" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="465,350,660,450">
+  <rect x="465.0" y="350.0" width="195.0" height="100.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="562.5" y="368.0" text-anchor="middle" class="node-type">PAYMENT SERVICE</text>
+  <text data-text-role="title" data-full-text="Payment" data-text-max-width="171.0" x="562.5" y="406.0" text-anchor="middle" class="node-title" font-size="18">Payment</text>
+  <text data-text-role="subtitle" data-full-text="orderId, card, amount" data-text-max-width="171.0" x="562.5" y="428.0" text-anchor="middle" class="node-sub" font-size="12">orderId, card, amount</text>
+  </g>
+  <g id="node-s" data-graph-role="node" data-node-id="s" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="885,350,1065,450">
+  <rect x="885.0" y="350.0" width="180.0" height="100.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="975.0" y="368.0" text-anchor="middle" class="node-type">DELIVERY SERVICE</text>
+  <text data-text-role="title" data-full-text="Delivery" data-text-max-width="156.0" x="975.0" y="406.0" text-anchor="middle" class="node-title" font-size="18">Delivery</text>
+  <text data-text-role="subtitle" data-full-text="orderId, courier" data-text-max-width="156.0" x="975.0" y="428.0" text-anchor="middle" class="node-sub" font-size="12">orderId, courier</text>
+  </g>
+  <g id="node-k" data-graph-role="node" data-node-id="k" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="675,350,870,450">
+  <rect x="675.0" y="350.0" width="195.0" height="100.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="772.5" y="368.0" text-anchor="middle" class="node-type">KITCHEN SERVICE</text>
+  <text data-text-role="title" data-full-text="Ticket" data-text-max-width="171.0" x="772.5" y="406.0" text-anchor="middle" class="node-title" font-size="18">Ticket</text>
+  <text data-text-role="subtitle" data-full-text="orderId, items, prep time" data-text-max-width="171.0" x="772.5" y="428.0" text-anchor="middle" class="node-sub" font-size="12">orderId, items, prep time</text>
+  </g>
+  <g id="r2-label" data-graph-role="label" data-owner="r2" data-graph-bounds="709.9,296,769.5,316">
+  <rect x="709.9" y="296.0" width="59.599999999999994" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="739.7" y="310.0" text-anchor="middle" class="arrow-label">orderId</text>
+  </g>
+</svg>

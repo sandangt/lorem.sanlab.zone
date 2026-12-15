@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460" data-generator="fireworks-tech-graph" data-schema-version="1" data-text-metrics="heuristic-v1" data-style-id="4" data-visual-theme="Notion Clean" data-diagram-type="architecture" data-motion-scene="" data-semantic-profile="generic" data-semantic-valid="true" data-quality-profile="standard" data-max-bends-per-edge="12" data-max-total-bends="100" data-max-route-stretch="5.0" data-max-bridged-crossings="8" data-min-node-gap="0.0" data-min-container-gutter="0.0" data-min-label-clearance="2.0" data-min-segment-length="0.0">
+  <defs>
+    <marker id="arrowA" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowB" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowE" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrowF" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrowH" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#d1d5db"/>
+    </marker>
+    <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Microsoft JhengHei', 'SimHei', sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #111827; }
+    .subtitle { font-size: 13px; font-weight: 500; fill: #9ca3af; }
+    .section { font-size: 13px; font-weight: 700; fill: #6b7280; letter-spacing: 1.4px; }
+    .section-sub { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .node-title { font-weight: 700; fill: #111827; }
+    .node-sub { font-weight: 500; fill: #374151; }
+    .node-type { font-size: 11px; font-weight: 700; fill: #6b7280; letter-spacing: 0.08em; }
+    .arrow-label { font-size: 12px; font-weight: 600; fill: #6b7280; }
+    .legend { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .footnote { font-size: 12px; font-weight: 500; fill: #6b7280; }
+    .metric-label { font-size: 8.5px; font-weight: 700; fill: #6b7280; text-transform: uppercase; }
+    .metric-value { font-size: 9.5px; font-weight: 700; fill: #111827; }
+    </style>
+  </defs>
+  <rect data-graph-role="background" width="1120.0" height="460.0" fill="#ffffff"/>
+  <text x="48.0" y="48" text-anchor="start" class="title">Circuit breaker states</text>
+  <text x="48.0" y="72" text-anchor="start" class="subtitle">stop calling a failing service, then probe it before trusting it again</text>
+  <line x1="48" y1="100" x2="1072.0" y2="100" stroke="#e5e7eb" stroke-width="1"/>
+  <path id="a1" data-graph-role="edge" data-edge-id="a1" data-source="closed" data-target="open" data-edge-kind="flow" data-topic-id="" data-flow="feedback" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 260,245 L 460,245" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <path id="a2" data-graph-role="edge" data-edge-id="a2" data-source="open" data-target="half" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="0" data-route-stretch="1.0" data-bridges="" d="M 660,245 L 860,245" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a3" data-graph-role="edge" data-edge-id="a3" data-source="half" data-target="closed" data-edge-kind="flow" data-topic-id="" data-flow="control" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.06" data-bridges="" d="M 960,290 L 960,314 L 160,314 L 160,290" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowA)"/>
+  <path id="a4" data-graph-role="edge" data-edge-id="a4" data-source="half" data-target="open" data-edge-kind="flow" data-topic-id="" data-flow="feedback" data-motion-role="" data-motion-stage="" data-motion-order="" data-protocol="" data-via="" data-critical-path-id="" data-critical-hop="" data-critical-hops="" data-critical="false" data-bends="2" data-route-stretch="1.05" data-bridges="" d="M 960,200 L 960,190 L 560,190 L 560,200" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowF)"/>
+  <g id="node-closed" data-graph-role="node" data-node-id="closed" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="60,200,260,290">
+  <rect x="60.0" y="200.0" width="200.0" height="90.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="160.0" y="218.0" text-anchor="middle" class="node-type">CLOSED</text>
+  <text data-text-role="title" data-full-text="Calls pass through" data-text-max-width="176.0" x="160.0" y="251.0" text-anchor="middle" class="node-title" font-size="17.19">Calls pass through</text>
+  <text data-text-role="subtitle" data-full-text="failures are counted" data-text-max-width="176.0" x="160.0" y="273.0" text-anchor="middle" class="node-sub" font-size="12">failures are counted</text>
+  </g>
+  <g id="node-open" data-graph-role="node" data-node-id="open" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="460,200,660,290">
+  <rect x="460.0" y="200.0" width="200.0" height="90.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="560.0" y="218.0" text-anchor="middle" class="node-type">OPEN</text>
+  <text data-text-role="title" data-full-text="Calls fail fast" data-text-max-width="176.0" x="560.0" y="251.0" text-anchor="middle" class="node-title" font-size="18">Calls fail fast</text>
+  <text data-text-role="subtitle" data-full-text="fallback, no remote call" data-text-max-width="176.0" x="560.0" y="273.0" text-anchor="middle" class="node-sub" font-size="12">fallback, no remote call</text>
+  </g>
+  <g id="node-half" data-graph-role="node" data-node-id="half" data-semantic-role="rect" data-motion-role="" data-motion-stage="" data-motion-order="" data-parent="" data-deployment-id="" data-topic-id="" data-span-id="" data-station-order="" data-status="" data-start-ms="" data-duration-ms="" data-parent-span="" data-graph-bounds="860,200,1060,290">
+  <rect x="860.0" y="200.0" width="200.0" height="90.0" rx="4.0" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.8"/>
+  <text x="960.0" y="218.0" text-anchor="middle" class="node-type">HALF-OPEN</text>
+  <text data-text-role="title" data-full-text="A few trial calls" data-text-max-width="176.0" x="960.0" y="251.0" text-anchor="middle" class="node-title" font-size="18">A few trial calls</text>
+  <text data-text-role="subtitle" data-full-text="decide on the results" data-text-max-width="176.0" x="960.0" y="273.0" text-anchor="middle" class="node-sub" font-size="12">decide on the results</text>
+  </g>
+  <g id="a1-label" data-graph-role="label" data-owner="a1" data-graph-bounds="302,214,418,234">
+  <rect x="302.0" y="214.0" width="116.0" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="360.0" y="228.0" text-anchor="middle" class="arrow-label">errors over 50%</text>
+  </g>
+  <g id="a2-label" data-graph-role="label" data-owner="a2" data-graph-bounds="725.88,214,794.12,234">
+  <rect x="725.88" y="214.0" width="68.24" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="760.0" y="228.0" text-anchor="middle" class="arrow-label">wait 30 s</text>
+  </g>
+  <g id="a3-label" data-graph-role="label" data-owner="a3" data-graph-bounds="495.76,301,624.24,321">
+  <rect x="495.76" y="301.0" width="128.48000000000002" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="560.0" y="315.0" text-anchor="middle" class="arrow-label">trial calls succeed</text>
+  </g>
+  <g id="a4-label" data-graph-role="label" data-owner="a4" data-graph-bounds="709.32,159,810.68,179">
+  <rect x="709.32" y="159.0" width="101.36000000000001" height="20" rx="6" fill="#ffffff" opacity="0.96"/>
+  <text x="760.0" y="173.0" text-anchor="middle" class="arrow-label">trial calls fail</text>
+  </g>
+</svg>
